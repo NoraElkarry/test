@@ -7,6 +7,7 @@ int main()
 {
     std::cout << "Hello World!\n";
     std::cout << "Nora Elkarry\n";
+    std::cout << "hiiii\n";
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
