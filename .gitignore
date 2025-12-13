@@ -1,0 +1,5 @@
+#commint in gitignore file
+*.sln
+.vs/
+*.vcxproj
+*.vcxproj.*
