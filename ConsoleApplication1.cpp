@@ -2,8 +2,8 @@
 //
 
 #include <iostream>
-int sumfun(int a, int b) {
-    return a + b;
+int sumfun(int a, int b,int c) {
+    return a + b + c;
 }
 int main()
 {
