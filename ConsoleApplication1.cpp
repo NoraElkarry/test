@@ -2,7 +2,7 @@
 //
 
 #include <iostream>
-int sumfun(int a, int b,int c) {
+int sumfunction(int a, int b,int c) {
     return a + b + c;
 }
 int main()
